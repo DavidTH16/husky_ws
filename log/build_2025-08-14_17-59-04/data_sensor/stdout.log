@@ -1,0 +1,23 @@
+running egg_info
+writing ../../build/data_sensor/data_sensor.egg-info/PKG-INFO
+writing dependency_links to ../../build/data_sensor/data_sensor.egg-info/dependency_links.txt
+writing entry points to ../../build/data_sensor/data_sensor.egg-info/entry_points.txt
+writing requirements to ../../build/data_sensor/data_sensor.egg-info/requires.txt
+writing top-level names to ../../build/data_sensor/data_sensor.egg-info/top_level.txt
+reading manifest file '../../build/data_sensor/data_sensor.egg-info/SOURCES.txt'
+writing manifest file '../../build/data_sensor/data_sensor.egg-info/SOURCES.txt'
+running build
+running build_py
+copying data_sensor/imu_data_listener.py -> /home/david/husky_ws/build/data_sensor/build/lib/data_sensor
+running install
+running install_lib
+copying /home/david/husky_ws/build/data_sensor/build/lib/data_sensor/imu_data_listener.py -> /home/david/husky_ws/install/data_sensor/lib/python3.12/site-packages/data_sensor
+byte-compiling /home/david/husky_ws/install/data_sensor/lib/python3.12/site-packages/data_sensor/imu_data_listener.py to imu_data_listener.cpython-312.pyc
+running install_data
+running install_egg_info
+removing '/home/david/husky_ws/install/data_sensor/lib/python3.12/site-packages/data_sensor-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/data_sensor/data_sensor.egg-info to /home/david/husky_ws/install/data_sensor/lib/python3.12/site-packages/data_sensor-0.0.0-py3.12.egg-info
+running install_scripts
+Installing distance_sensor_node script to /home/david/husky_ws/install/data_sensor/lib/data_sensor
+Installing husky_imu_subscriber script to /home/david/husky_ws/install/data_sensor/lib/data_sensor
+writing list of installed files to '/home/david/husky_ws/build/data_sensor/install.log'

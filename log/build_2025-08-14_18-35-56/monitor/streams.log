@@ -1,0 +1,22 @@
+[1.791s] Invoking command in '/home/david/husky_ws/src/monitor': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/david/husky_ws/build/monitor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/david/husky_ws/install/monitor/lib/python3.12/site-packages:/home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages:/home/david/husky_ws/install/monitor/lib/python3.12/site-packages:/home/david/husky_ws/install/launch_husky/lib/python3.12/site-packages:/home/david/husky_ws/install/interfaces/lib/python3.12/site-packages:/home/david/husky_ws/install/data_sensor/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/monitor build --build-base /home/david/husky_ws/build/monitor/build install --record /home/david/husky_ws/build/monitor/install.log --single-version-externally-managed install_data
+[2.468s] running egg_info
+[2.505s] writing ../../build/monitor/monitor.egg-info/PKG-INFO
+[2.508s] writing dependency_links to ../../build/monitor/monitor.egg-info/dependency_links.txt
+[2.508s] writing entry points to ../../build/monitor/monitor.egg-info/entry_points.txt
+[2.508s] writing requirements to ../../build/monitor/monitor.egg-info/requires.txt
+[2.508s] writing top-level names to ../../build/monitor/monitor.egg-info/top_level.txt
+[2.596s] reading manifest file '../../build/monitor/monitor.egg-info/SOURCES.txt'
+[2.597s] writing manifest file '../../build/monitor/monitor.egg-info/SOURCES.txt'
+[2.598s] running build
+[2.598s] running build_py
+[2.599s] running install
+[2.613s] running install_lib
+[2.663s] running install_data
+[2.663s] running install_egg_info
+[2.702s] removing '/home/david/husky_ws/install/monitor/lib/python3.12/site-packages/monitor-0.0.0-py3.12.egg-info' (and everything under it)
+[2.703s] Copying ../../build/monitor/monitor.egg-info to /home/david/husky_ws/install/monitor/lib/python3.12/site-packages/monitor-0.0.0-py3.12.egg-info
+[2.704s] running install_scripts
+[3.068s] Installing imu_husky_monitor script to /home/david/husky_ws/install/monitor/lib/monitor
+[3.069s] Installing lidar_husky_monitor script to /home/david/husky_ws/install/monitor/lib/monitor
+[3.070s] writing list of installed files to '/home/david/husky_ws/build/monitor/install.log'
+[3.160s] Invoked command in '/home/david/husky_ws/src/monitor' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/david/husky_ws/build/monitor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/david/husky_ws/install/monitor/lib/python3.12/site-packages:/home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages:/home/david/husky_ws/install/monitor/lib/python3.12/site-packages:/home/david/husky_ws/install/launch_husky/lib/python3.12/site-packages:/home/david/husky_ws/install/interfaces/lib/python3.12/site-packages:/home/david/husky_ws/install/data_sensor/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/monitor build --build-base /home/david/husky_ws/build/monitor/build install --record /home/david/husky_ws/build/monitor/install.log --single-version-externally-managed install_data

@@ -1,0 +1,6 @@
+{
+  "package_name": "interfaces",
+  "non_idl_tuples": [
+    "/home/david/husky_ws/src/interfaces:msg/ImuData.msg"
+  ]
+}

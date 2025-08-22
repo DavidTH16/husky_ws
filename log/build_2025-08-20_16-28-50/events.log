@@ -1,0 +1,811 @@
+[0.000000] (-) TimerEvent: {}
+[0.000159] (data_sensor) JobQueued: {'identifier': 'data_sensor', 'dependencies': OrderedDict()}
+[0.000192] (interfaces) JobQueued: {'identifier': 'interfaces', 'dependencies': OrderedDict()}
+[0.000211] (rosmonitoring_interfaces) JobQueued: {'identifier': 'rosmonitoring_interfaces', 'dependencies': OrderedDict()}
+[0.000226] (launch_husky) JobQueued: {'identifier': 'launch_husky', 'dependencies': OrderedDict({'data_sensor': '/home/david/husky_ws/install/data_sensor'})}
+[0.000245] (monitor) JobQueued: {'identifier': 'monitor', 'dependencies': OrderedDict({'rosmonitoring_interfaces': '/home/david/husky_ws/install/rosmonitoring_interfaces'})}
+[0.000262] (data_sensor) JobStarted: {'identifier': 'data_sensor'}
+[0.092272] (rosmonitoring_interfaces) JobStarted: {'identifier': 'rosmonitoring_interfaces'}
+[0.098593] (interfaces) JobStarted: {'identifier': 'interfaces'}
+[0.099099] (-) TimerEvent: {}
+[0.199333] (-) TimerEvent: {}
+[0.299658] (-) TimerEvent: {}
+[0.399959] (-) TimerEvent: {}
+[0.458591] (rosmonitoring_interfaces) JobProgress: {'identifier': 'rosmonitoring_interfaces', 'progress': 'cmake'}
+[0.479370] (rosmonitoring_interfaces) JobProgress: {'identifier': 'rosmonitoring_interfaces', 'progress': 'build'}
+[0.480174] (rosmonitoring_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/david/husky_ws/build/rosmonitoring_interfaces', '--', '-j8', '-l8'], 'cwd': '/home/david/husky_ws/build/rosmonitoring_interfaces', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'david', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/david', 'OLDPWD': '/home/david', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2851', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'david', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'david', 'TERM': 'xterm-256color', 'GAZEBO_MODEL_PATH': '/opt/ros/jazzy/share/', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/david/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/david-GT70-2PC:@/tmp/.ICE-unix/2653,unix/david-GT70-2PC:/tmp/.ICE-unix/2653', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/8b06f13d_d068_40ed_ad64_1f55fe8ce644', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.S7ZLB3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.145', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'IGN_GAZEBO_RESOURCE_PATH': '/opt/ros/jazzy/share', 'GSK_RENDERER': 'gl', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/david/husky_ws/build/rosmonitoring_interfaces', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.500094] (-) TimerEvent: {}
+[0.523303] (interfaces) JobProgress: {'identifier': 'interfaces', 'progress': 'cmake'}
+[0.591726] (interfaces) JobProgress: {'identifier': 'interfaces', 'progress': 'build'}
+[0.592393] (interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/david/husky_ws/build/interfaces', '--', '-j8', '-l8'], 'cwd': '/home/david/husky_ws/build/interfaces', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'david', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/david', 'OLDPWD': '/home/david', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2851', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'david', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'david', 'TERM': 'xterm-256color', 'GAZEBO_MODEL_PATH': '/opt/ros/jazzy/share/', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/david/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/david-GT70-2PC:@/tmp/.ICE-unix/2653,unix/david-GT70-2PC:/tmp/.ICE-unix/2653', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/8b06f13d_d068_40ed_ad64_1f55fe8ce644', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.S7ZLB3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.145', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'IGN_GAZEBO_RESOURCE_PATH': '/opt/ros/jazzy/share', 'GSK_RENDERER': 'gl', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/david/husky_ws/build/interfaces', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.600195] (-) TimerEvent: {}
+[0.700532] (-) TimerEvent: {}
+[0.800826] (-) TimerEvent: {}
+[0.901070] (-) TimerEvent: {}
+[1.001319] (-) TimerEvent: {}
+[1.101534] (-) TimerEvent: {}
+[1.201813] (-) TimerEvent: {}
+[1.302118] (-) TimerEvent: {}
+[1.402403] (-) TimerEvent: {}
+[1.502673] (-) TimerEvent: {}
+[1.602950] (-) TimerEvent: {}
+[1.703332] (-) TimerEvent: {}
+[1.803651] (-) TimerEvent: {}
+[1.903938] (-) TimerEvent: {}
+[2.004227] (-) TimerEvent: {}
+[2.104580] (-) TimerEvent: {}
+[2.204978] (-) TimerEvent: {}
+[2.305435] (-) TimerEvent: {}
+[2.406156] (-) TimerEvent: {}
+[2.506844] (-) TimerEvent: {}
+[2.607113] (-) TimerEvent: {}
+[2.707432] (-) TimerEvent: {}
+[2.807836] (-) TimerEvent: {}
+[2.908485] (-) TimerEvent: {}
+[3.008787] (-) TimerEvent: {}
+[3.109097] (-) TimerEvent: {}
+[3.209387] (-) TimerEvent: {}
+[3.231628] (rosmonitoring_interfaces) StdoutLine: {'line': b'[  2%] Built target rosmonitoring_interfaces__rosidl_generator_type_description\n'}
+[3.232026] (interfaces) StdoutLine: {'line': b'[  2%] Built target interfaces__rosidl_generator_type_description\n'}
+[3.309484] (-) TimerEvent: {}
+[3.315595] (interfaces) StdoutLine: {'line': b'[  5%] Built target interfaces__cpp\n'}
+[3.316010] (rosmonitoring_interfaces) StdoutLine: {'line': b'[  5%] Built target rosmonitoring_interfaces__cpp\n'}
+[3.371549] (interfaces) StdoutLine: {'line': b'[  5%] Built target ament_cmake_python_copy_interfaces\n'}
+[3.409590] (-) TimerEvent: {}
+[3.509908] (-) TimerEvent: {}
+[3.522618] (rosmonitoring_interfaces) StdoutLine: {'line': b'[  5%] Built target ament_cmake_python_copy_rosmonitoring_interfaces\n'}
+[3.555349] (interfaces) StdoutLine: {'line': b'[ 20%] Built target interfaces__rosidl_generator_c\n'}
+[3.561368] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 20%] Built target rosmonitoring_interfaces__rosidl_generator_c\n'}
+[3.610013] (-) TimerEvent: {}
+[3.673097] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 29%] Built target rosmonitoring_interfaces__rosidl_typesupport_c\n'}
+[3.678519] (interfaces) StdoutLine: {'line': b'[ 29%] Built target interfaces__rosidl_typesupport_c\n'}
+[3.684513] (interfaces) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/msg/detail/dds_fastrtps/imu_data__type_support.cpp.o\x1b[0m\n'}
+[3.709967] (interfaces) StdoutLine: {'line': b'[ 41%] Built target interfaces__rosidl_typesupport_introspection_c\n'}
+[3.710203] (-) TimerEvent: {}
+[3.717259] (interfaces) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/msg/detail/imu_data__type_support_c.cpp.o\x1b[0m\n'}
+[3.771905] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 38%] Built target rosmonitoring_interfaces__rosidl_typesupport_introspection_c\n'}
+[3.788607] (interfaces) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/msg/imu_data__type_support.cpp.o\x1b[0m\n'}
+[3.796164] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/rosmonitoring_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rosmonitoring_interfaces/msg/monitor_error__type_support.cpp.o\x1b[0m\n'}
+[3.810331] (-) TimerEvent: {}
+[3.858727] (interfaces) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/msg/detail/imu_data__type_support.cpp.o\x1b[0m\n'}
+[3.860692] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object CMakeFiles/rosmonitoring_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rosmonitoring_interfaces/msg/detail/dds_fastrtps/monitor_error__type_support.cpp.o\x1b[0m\n'}
+[3.865136] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/rosmonitoring_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rosmonitoring_interfaces/msg/detail/monitor_error__type_support.cpp.o\x1b[0m\n'}
+[3.910425] (-) TimerEvent: {}
+[3.970868] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/rosmonitoring_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rosmonitoring_interfaces/msg/detail/monitor_error__type_support_c.cpp.o\x1b[0m\n'}
+[4.010548] (-) TimerEvent: {}
+[4.075256] (rosmonitoring_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[4.075518] (interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[4.105058] (interfaces) StdoutLine: {'line': b'writing interfaces.egg-info/PKG-INFO\n'}
+[4.105293] (rosmonitoring_interfaces) StdoutLine: {'line': b'writing rosmonitoring_interfaces.egg-info/PKG-INFO\n'}
+[4.105476] (interfaces) StdoutLine: {'line': b'writing dependency_links to interfaces.egg-info/dependency_links.txt\n'}
+[4.105743] (interfaces) StdoutLine: {'line': b'writing top-level names to interfaces.egg-info/top_level.txt\n'}
+[4.105865] (rosmonitoring_interfaces) StdoutLine: {'line': b'writing dependency_links to rosmonitoring_interfaces.egg-info/dependency_links.txt\n'}
+[4.105956] (rosmonitoring_interfaces) StdoutLine: {'line': b'writing top-level names to rosmonitoring_interfaces.egg-info/top_level.txt\n'}
+[4.110619] (-) TimerEvent: {}
+[4.187762] (interfaces) StdoutLine: {'line': b"reading manifest file 'interfaces.egg-info/SOURCES.txt'\n"}
+[4.188046] (rosmonitoring_interfaces) StdoutLine: {'line': b"reading manifest file 'rosmonitoring_interfaces.egg-info/SOURCES.txt'\n"}
+[4.210727] (-) TimerEvent: {}
+[4.219786] (rosmonitoring_interfaces) StdoutLine: {'line': b"writing manifest file 'rosmonitoring_interfaces.egg-info/SOURCES.txt'\n"}
+[4.252696] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 50%] Built target ament_cmake_python_build_rosmonitoring_interfaces_egg\n'}
+[4.311004] (-) TimerEvent: {}
+[4.354838] (interfaces) StdoutLine: {'line': b"writing manifest file 'interfaces.egg-info/SOURCES.txt'\n"}
+[4.387745] (interfaces) StdoutLine: {'line': b'[ 50%] Built target ament_cmake_python_build_interfaces_egg\n'}
+[4.411125] (-) TimerEvent: {}
+[4.511472] (-) TimerEvent: {}
+[4.612080] (-) TimerEvent: {}
+[4.712839] (-) TimerEvent: {}
+[4.813510] (-) TimerEvent: {}
+[4.913935] (-) TimerEvent: {}
+[5.014748] (-) TimerEvent: {}
+[5.115415] (-) TimerEvent: {}
+[5.215878] (-) TimerEvent: {}
+[5.316661] (-) TimerEvent: {}
+[5.417431] (-) TimerEvent: {}
+[5.518133] (-) TimerEvent: {}
+[5.618775] (-) TimerEvent: {}
+[5.719206] (-) TimerEvent: {}
+[5.819891] (-) TimerEvent: {}
+[5.920568] (-) TimerEvent: {}
+[6.021353] (-) TimerEvent: {}
+[6.122109] (-) TimerEvent: {}
+[6.222822] (-) TimerEvent: {}
+[6.323184] (-) TimerEvent: {}
+[6.423666] (-) TimerEvent: {}
+[6.524349] (-) TimerEvent: {}
+[6.624743] (-) TimerEvent: {}
+[6.725404] (-) TimerEvent: {}
+[6.825764] (-) TimerEvent: {}
+[6.926223] (-) TimerEvent: {}
+[7.026853] (-) TimerEvent: {}
+[7.127362] (-) TimerEvent: {}
+[7.228055] (-) TimerEvent: {}
+[7.328802] (-) TimerEvent: {}
+[7.429604] (-) TimerEvent: {}
+[7.530356] (-) TimerEvent: {}
+[7.631267] (-) TimerEvent: {}
+[7.731996] (-) TimerEvent: {}
+[7.832692] (-) TimerEvent: {}
+[7.933375] (-) TimerEvent: {}
+[8.034092] (-) TimerEvent: {}
+[8.134700] (-) TimerEvent: {}
+[8.235061] (-) TimerEvent: {}
+[8.335820] (-) TimerEvent: {}
+[8.436462] (-) TimerEvent: {}
+[8.536842] (-) TimerEvent: {}
+[8.637491] (-) TimerEvent: {}
+[8.738294] (-) TimerEvent: {}
+[8.838747] (-) TimerEvent: {}
+[8.939636] (-) TimerEvent: {}
+[9.040258] (-) TimerEvent: {}
+[9.140713] (-) TimerEvent: {}
+[9.241434] (-) TimerEvent: {}
+[9.342135] (-) TimerEvent: {}
+[9.442751] (-) TimerEvent: {}
+[9.543343] (-) TimerEvent: {}
+[9.643659] (-) TimerEvent: {}
+[9.744196] (-) TimerEvent: {}
+[9.844912] (-) TimerEvent: {}
+[9.945413] (-) TimerEvent: {}
+[10.046217] (-) TimerEvent: {}
+[10.146998] (-) TimerEvent: {}
+[10.247409] (-) TimerEvent: {}
+[10.347996] (-) TimerEvent: {}
+[10.448509] (-) TimerEvent: {}
+[10.548973] (-) TimerEvent: {}
+[10.649800] (-) TimerEvent: {}
+[10.750516] (-) TimerEvent: {}
+[10.851186] (-) TimerEvent: {}
+[10.951843] (-) TimerEvent: {}
+[11.052128] (-) TimerEvent: {}
+[11.152466] (-) TimerEvent: {}
+[11.252902] (-) TimerEvent: {}
+[11.353200] (-) TimerEvent: {}
+[11.453484] (-) TimerEvent: {}
+[11.553772] (-) TimerEvent: {}
+[11.654184] (-) TimerEvent: {}
+[11.755637] (-) TimerEvent: {}
+[11.856014] (-) TimerEvent: {}
+[11.956319] (-) TimerEvent: {}
+[12.056708] (-) TimerEvent: {}
+[12.157072] (-) TimerEvent: {}
+[12.257541] (-) TimerEvent: {}
+[12.358246] (-) TimerEvent: {}
+[12.458666] (-) TimerEvent: {}
+[12.559387] (-) TimerEvent: {}
+[12.660271] (-) TimerEvent: {}
+[12.760941] (-) TimerEvent: {}
+[12.848311] (interfaces) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking CXX shared library libinterfaces__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[12.848584] (interfaces) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking CXX shared library libinterfaces__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[12.848708] (interfaces) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking CXX shared library libinterfaces__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[12.848821] (interfaces) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking CXX shared library libinterfaces__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[12.848931] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking CXX shared library librosmonitoring_interfaces__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[12.849058] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking CXX shared library librosmonitoring_interfaces__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[12.849171] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking CXX shared library librosmonitoring_interfaces__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[12.849480] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking CXX shared library librosmonitoring_interfaces__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[12.861553] (-) TimerEvent: {}
+[12.961922] (-) TimerEvent: {}
+[13.062419] (-) TimerEvent: {}
+[13.163111] (-) TimerEvent: {}
+[13.263521] (-) TimerEvent: {}
+[13.364357] (-) TimerEvent: {}
+[13.465019] (-) TimerEvent: {}
+[13.565680] (-) TimerEvent: {}
+[13.666333] (-) TimerEvent: {}
+[13.766760] (-) TimerEvent: {}
+[13.867073] (-) TimerEvent: {}
+[13.967689] (-) TimerEvent: {}
+[14.068508] (-) TimerEvent: {}
+[14.168838] (-) TimerEvent: {}
+[14.182402] (interfaces) StdoutLine: {'line': b'[ 64%] Built target interfaces__rosidl_typesupport_cpp\n'}
+[14.190796] (interfaces) StdoutLine: {'line': b'[ 67%] Built target interfaces__rosidl_typesupport_fastrtps_c\n'}
+[14.191221] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 64%] Built target rosmonitoring_interfaces__rosidl_typesupport_cpp\n'}
+[14.192387] (interfaces) StdoutLine: {'line': b'[ 70%] Built target interfaces__rosidl_typesupport_introspection_cpp\n'}
+[14.192906] (interfaces) StdoutLine: {'line': b'[ 73%] Built target interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[14.206378] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 67%] Built target rosmonitoring_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[14.211820] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 73%] Built target rosmonitoring_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[14.212098] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 73%] Built target rosmonitoring_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[14.246543] (interfaces) StdoutLine: {'line': b'[ 73%] Built target interfaces\n'}
+[14.246724] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 73%] Built target rosmonitoring_interfaces\n'}
+[14.268951] (-) TimerEvent: {}
+[14.300023] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 76%] Built target rosmonitoring_interfaces__py\n'}
+[14.300237] (interfaces) StdoutLine: {'line': b'[ 76%] Built target interfaces__py\n'}
+[14.369074] (-) TimerEvent: {}
+[14.372610] (interfaces) StdoutLine: {'line': b'[ 79%] \x1b[32mBuilding C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/msg/_imu_data_s.c.o\x1b[0m\n'}
+[14.377901] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 79%] \x1b[32mBuilding C object CMakeFiles/rosmonitoring_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rosmonitoring_interfaces/msg/_monitor_error_s.c.o\x1b[0m\n'}
+[14.469256] (-) TimerEvent: {}
+[14.569647] (-) TimerEvent: {}
+[14.670046] (-) TimerEvent: {}
+[14.770491] (-) TimerEvent: {}
+[14.871014] (-) TimerEvent: {}
+[14.971631] (-) TimerEvent: {}
+[15.071906] (-) TimerEvent: {}
+[15.172189] (-) TimerEvent: {}
+[15.272480] (-) TimerEvent: {}
+[15.372797] (-) TimerEvent: {}
+[15.473043] (-) TimerEvent: {}
+[15.573336] (-) TimerEvent: {}
+[15.673639] (-) TimerEvent: {}
+[15.773978] (-) TimerEvent: {}
+[15.874438] (-) TimerEvent: {}
+[15.975178] (-) TimerEvent: {}
+[16.075873] (-) TimerEvent: {}
+[16.176196] (-) TimerEvent: {}
+[16.276523] (-) TimerEvent: {}
+[16.376813] (-) TimerEvent: {}
+[16.478358] (-) TimerEvent: {}
+[16.579171] (-) TimerEvent: {}
+[16.679531] (-) TimerEvent: {}
+[16.779961] (-) TimerEvent: {}
+[16.880733] (-) TimerEvent: {}
+[16.981146] (-) TimerEvent: {}
+[17.081474] (-) TimerEvent: {}
+[17.181754] (-) TimerEvent: {}
+[17.282006] (-) TimerEvent: {}
+[17.382269] (-) TimerEvent: {}
+[17.482553] (-) TimerEvent: {}
+[17.582833] (-) TimerEvent: {}
+[17.683099] (-) TimerEvent: {}
+[17.783440] (-) TimerEvent: {}
+[17.883858] (-) TimerEvent: {}
+[17.984221] (-) TimerEvent: {}
+[18.084624] (-) TimerEvent: {}
+[18.185192] (-) TimerEvent: {}
+[18.285889] (-) TimerEvent: {}
+[18.386543] (-) TimerEvent: {}
+[18.487136] (-) TimerEvent: {}
+[18.587921] (-) TimerEvent: {}
+[18.688417] (-) TimerEvent: {}
+[18.789072] (-) TimerEvent: {}
+[18.889429] (-) TimerEvent: {}
+[18.989893] (-) TimerEvent: {}
+[19.090867] (-) TimerEvent: {}
+[19.191592] (-) TimerEvent: {}
+[19.291911] (-) TimerEvent: {}
+[19.392338] (-) TimerEvent: {}
+[19.493072] (-) TimerEvent: {}
+[19.593831] (-) TimerEvent: {}
+[19.694610] (-) TimerEvent: {}
+[19.795473] (-) TimerEvent: {}
+[19.896080] (-) TimerEvent: {}
+[19.996354] (-) TimerEvent: {}
+[20.096737] (-) TimerEvent: {}
+[20.197399] (-) TimerEvent: {}
+[20.297764] (-) TimerEvent: {}
+[20.398467] (-) TimerEvent: {}
+[20.499386] (-) TimerEvent: {}
+[20.600004] (-) TimerEvent: {}
+[20.700894] (-) TimerEvent: {}
+[20.801582] (-) TimerEvent: {}
+[20.902345] (-) TimerEvent: {}
+[21.002804] (-) TimerEvent: {}
+[21.103525] (-) TimerEvent: {}
+[21.204025] (-) TimerEvent: {}
+[21.304755] (-) TimerEvent: {}
+[21.405436] (-) TimerEvent: {}
+[21.506148] (-) TimerEvent: {}
+[21.606804] (-) TimerEvent: {}
+[21.615863] (interfaces) StdoutLine: {'line': b'[ 82%] \x1b[32m\x1b[1mLinking C shared library libinterfaces__rosidl_generator_py.so\x1b[0m\n'}
+[21.616743] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 82%] \x1b[32m\x1b[1mLinking C shared library librosmonitoring_interfaces__rosidl_generator_py.so\x1b[0m\n'}
+[21.706953] (-) TimerEvent: {}
+[21.725722] (interfaces) StdoutLine: {'line': b'[ 82%] Built target interfaces__rosidl_generator_py\n'}
+[21.726023] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 82%] Built target rosmonitoring_interfaces__rosidl_generator_py\n'}
+[21.807225] (-) TimerEvent: {}
+[21.908022] (-) TimerEvent: {}
+[21.982675] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/rosmonitoring_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/rosmonitoring_interfaces/_rosmonitoring_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[21.983012] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/rosmonitoring_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/rosmonitoring_interfaces/_rosmonitoring_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[21.989262] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/rosmonitoring_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/rosmonitoring_interfaces/_rosmonitoring_interfaces_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[21.989551] (interfaces) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/interfaces/_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[21.991784] (interfaces) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/interfaces/_interfaces_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[22.008129] (-) TimerEvent: {}
+[22.083013] (interfaces) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/interfaces/_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[22.108256] (-) TimerEvent: {}
+[22.156276] (interfaces) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/interfaces/interfaces_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[22.158768] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/rosmonitoring_interfaces/rosmonitoring_interfaces_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[22.161464] (rosmonitoring_interfaces) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/rosmonitoring_interfaces/rosmonitoring_interfaces_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[22.171770] (interfaces) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/interfaces/interfaces_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[22.191694] (rosmonitoring_interfaces) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/rosmonitoring_interfaces/rosmonitoring_interfaces_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[22.200280] (rosmonitoring_interfaces) StdoutLine: {'line': b'[100%] Built target rosmonitoring_interfaces_s__rosidl_typesupport_fastrtps_c\n'}
+[22.201277] (interfaces) StdoutLine: {'line': b'[ 97%] Built target interfaces_s__rosidl_typesupport_c\n'}
+[22.207104] (rosmonitoring_interfaces) StdoutLine: {'line': b'[100%] Built target rosmonitoring_interfaces_s__rosidl_typesupport_c\n'}
+[22.208321] (-) TimerEvent: {}
+[22.261634] (interfaces) StdoutLine: {'line': b'[ 97%] Built target interfaces_s__rosidl_typesupport_introspection_c\n'}
+[22.261919] (rosmonitoring_interfaces) StdoutLine: {'line': b'[100%] Built target rosmonitoring_interfaces_s__rosidl_typesupport_introspection_c\n'}
+[22.264553] (interfaces) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/interfaces/interfaces_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[22.274464] (rosmonitoring_interfaces) CommandEnded: {'returncode': 0}
+[22.298242] (interfaces) StdoutLine: {'line': b'[100%] Built target interfaces_s__rosidl_typesupport_fastrtps_c\n'}
+[22.308456] (-) TimerEvent: {}
+[22.366955] (rosmonitoring_interfaces) JobProgress: {'identifier': 'rosmonitoring_interfaces', 'progress': 'install'}
+[22.402170] (rosmonitoring_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/david/husky_ws/build/rosmonitoring_interfaces'], 'cwd': '/home/david/husky_ws/build/rosmonitoring_interfaces', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'david', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/david', 'OLDPWD': '/home/david', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2851', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'david', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'david', 'TERM': 'xterm-256color', 'GAZEBO_MODEL_PATH': '/opt/ros/jazzy/share/', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/david/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/david-GT70-2PC:@/tmp/.ICE-unix/2653,unix/david-GT70-2PC:/tmp/.ICE-unix/2653', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/8b06f13d_d068_40ed_ad64_1f55fe8ce644', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.S7ZLB3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.145', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'IGN_GAZEBO_RESOURCE_PATH': '/opt/ros/jazzy/share', 'GSK_RENDERER': 'gl', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/david/husky_ws/build/rosmonitoring_interfaces', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[22.404032] (interfaces) CommandEnded: {'returncode': 0}
+[22.408546] (-) TimerEvent: {}
+[22.476248] (interfaces) JobProgress: {'identifier': 'interfaces', 'progress': 'install'}
+[22.476596] (interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/david/husky_ws/build/interfaces'], 'cwd': '/home/david/husky_ws/build/interfaces', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'david', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/david', 'OLDPWD': '/home/david', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2851', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'david', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'david', 'TERM': 'xterm-256color', 'GAZEBO_MODEL_PATH': '/opt/ros/jazzy/share/', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/david/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/david-GT70-2PC:@/tmp/.ICE-unix/2653,unix/david-GT70-2PC:/tmp/.ICE-unix/2653', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/8b06f13d_d068_40ed_ad64_1f55fe8ce644', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.S7ZLB3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.145', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'IGN_GAZEBO_RESOURCE_PATH': '/opt/ros/jazzy/share', 'GSK_RENDERER': 'gl', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/david/husky_ws/build/interfaces', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[22.508696] (-) TimerEvent: {}
+[22.510860] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[22.545141] (interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[22.606192] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/ament_index/resource_index/rosidl_interfaces/interfaces\n'}
+[22.606778] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/ament_index/resource_index/rosidl_interfaces/rosmonitoring_interfaces\n'}
+[22.606966] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/msg/ImuData.json\n'}
+[22.607123] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/msg/MonitorError.json\n'}
+[22.607273] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces\n'}
+[22.607471] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces\n'}
+[22.608809] (-) TimerEvent: {}
+[22.645154] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg\n'}
+[22.645566] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg\n'}
+[22.646668] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail\n'}
+[22.647038] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail\n'}
+[22.647335] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__type_support.c\n'}
+[22.647915] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__functions.h\n'}
+[22.648143] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__functions.c\n'}
+[22.648373] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__description.c\n'}
+[22.648590] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__type_support.h\n'}
+[22.648784] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__struct.h\n'}
+[22.648976] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__functions.c\n'}
+[22.649183] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__struct.h\n'}
+[22.649470] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__description.c\n'}
+[22.649675] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__type_support.c\n'}
+[22.649865] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__type_support.h\n'}
+[22.650053] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__functions.h\n'}
+[22.650242] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/imu_data.h\n'}
+[22.650466] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[22.650664] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/environment/library_path.sh\n'}
+[22.650852] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/environment/library_path.dsv\n'}
+[22.651039] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/monitor_error.h\n'}
+[22.651242] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[22.651466] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/environment/library_path.sh\n'}
+[22.651662] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/environment/library_path.dsv\n'}
+[22.709100] (-) TimerEvent: {}
+[22.718871] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/lib/libinterfaces__rosidl_generator_c.so\n'}
+[22.719720] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces\n'}
+[22.721051] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/librosmonitoring_interfaces__rosidl_generator_c.so\n'}
+[22.721253] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces\n'}
+[22.756525] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg\n'}
+[22.757137] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail\n'}
+[22.757567] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__rosidl_typesupport_fastrtps_c.h\n'}
+[22.758186] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[22.758790] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg\n'}
+[22.759333] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail\n'}
+[22.759701] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__rosidl_typesupport_fastrtps_c.h\n'}
+[22.760013] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[22.787797] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/librosmonitoring_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[22.796229] (interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[22.804953] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/david/husky_ws/install/rosmonitoring_interfaces/lib/librosmonitoring_interfaces__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[22.805596] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces\n'}
+[22.806210] (interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/david/husky_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[22.806626] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces\n'}
+[22.809363] (-) TimerEvent: {}
+[22.845671] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg\n'}
+[22.846423] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg\n'}
+[22.847223] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail\n'}
+[22.847736] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail\n'}
+[22.889594] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__type_support.c\n'}
+[22.890440] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__rosidl_typesupport_introspection_c.h\n'}
+[22.891407] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[22.891847] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__rosidl_typesupport_introspection_c.h\n'}
+[22.892334] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__type_support.c\n'}
+[22.892756] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[22.893136] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/librosmonitoring_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[22.894122] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_introspection_c.so\n'}
+[22.894943] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/librosmonitoring_interfaces__rosidl_typesupport_c.so\n'}
+[22.895155] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_c.so\n'}
+[22.895375] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces\n'}
+[22.895619] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg\n'}
+[22.895742] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces\n'}
+[22.895843] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg\n'}
+[22.895932] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail\n'}
+[22.896037] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__traits.hpp\n'}
+[22.896156] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__struct.hpp\n'}
+[22.896242] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__type_support.hpp\n'}
+[22.896354] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__builder.hpp\n'}
+[22.896452] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/imu_data.hpp\n'}
+[22.896519] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[22.896583] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces\n'}
+[22.896647] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg\n'}
+[22.896709] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail\n'}
+[22.896772] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/dds_fastrtps\n'}
+[22.896854] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[22.896918] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[22.909601] (-) TimerEvent: {}
+[22.932887] (interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[22.934155] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail\n'}
+[22.935030] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__traits.hpp\n'}
+[22.935278] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__builder.hpp\n'}
+[22.935658] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__struct.hpp\n'}
+[22.935866] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__type_support.hpp\n'}
+[22.936062] (interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/david/husky_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[22.936274] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[22.936522] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/monitor_error.hpp\n'}
+[22.936716] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces\n'}
+[22.936922] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces\n'}
+[22.937115] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg\n'}
+[22.937329] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail\n'}
+[22.937549] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[22.937711] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/dds_fastrtps\n'}
+[22.937805] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[22.968984] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/librosmonitoring_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[22.970195] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/david/husky_ws/install/rosmonitoring_interfaces/lib/librosmonitoring_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[22.970642] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces\n'}
+[22.989793] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg\n'}
+[22.990617] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail\n'}
+[22.991092] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__type_support.cpp\n'}
+[22.991758] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__rosidl_typesupport_introspection_cpp.hpp\n'}
+[23.009870] (-) TimerEvent: {}
+[23.010807] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg\n'}
+[23.011564] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail\n'}
+[23.011952] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__type_support.cpp\n'}
+[23.012264] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__rosidl_typesupport_introspection_cpp.hpp\n'}
+[23.022034] (interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[23.022747] (interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/david/husky_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[23.047594] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/librosmonitoring_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[23.048741] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/david/husky_ws/install/rosmonitoring_interfaces/lib/librosmonitoring_interfaces__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[23.049579] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/librosmonitoring_interfaces__rosidl_typesupport_cpp.so\n'}
+[23.050583] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/david/husky_ws/install/rosmonitoring_interfaces/lib/librosmonitoring_interfaces__rosidl_typesupport_cpp.so" to ""\n'}
+[23.051059] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/environment/pythonpath.sh\n'}
+[23.051412] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/environment/pythonpath.dsv\n'}
+[23.051673] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces-0.0.0-py3.12.egg-info\n'}
+[23.051913] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[23.052394] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[23.052693] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[23.053020] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[23.053330] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces\n'}
+[23.053634] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/rosmonitoring_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[23.054056] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/msg\n'}
+[23.054299] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/msg/_monitor_error_s.c\n'}
+[23.054518] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/msg/__init__.py\n'}
+[23.054725] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/msg/_monitor_error.py\n'}
+[23.054922] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/_rosmonitoring_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[23.055114] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/rosmonitoring_interfaces_s__rosidl_typesupport_c.so\n'}
+[23.055320] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/_rosmonitoring_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[23.055424] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/_rosmonitoring_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[23.055519] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/__init__.py\n'}
+[23.055612] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/rosmonitoring_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[23.066603] (interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_cpp.so\n'}
+[23.067076] (interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/david/husky_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_cpp.so" to ""\n'}
+[23.067320] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/environment/pythonpath.sh\n'}
+[23.067431] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/environment/pythonpath.dsv\n'}
+[23.067501] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces-0.0.0-py3.12.egg-info\n'}
+[23.067578] (interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[23.109963] (-) TimerEvent: {}
+[23.147910] (interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[23.148611] (interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[23.149113] (interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[23.149690] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces\n'}
+[23.150164] (interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[23.150606] (interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_c.so\n'}
+[23.151078] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/msg\n'}
+[23.151478] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_imu_data.py\n'}
+[23.151643] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_imu_data_s.c\n'}
+[23.151790] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/msg/__init__.py\n'}
+[23.151934] (interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[23.152065] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[23.152182] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/__init__.py\n'}
+[23.152271] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[23.152364] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[23.203974] (rosmonitoring_interfaces) StdoutLine: {'line': b"Listing '/home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces'...\n"}
+[23.204178] (rosmonitoring_interfaces) StdoutLine: {'line': b"Listing '/home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/msg'...\n"}
+[23.210083] (-) TimerEvent: {}
+[23.210279] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/rosmonitoring_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[23.210811] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/rosmonitoring_interfaces_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[23.228388] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/rosmonitoring_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[23.228693] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/rosmonitoring_interfaces_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[23.264408] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/rosmonitoring_interfaces_s__rosidl_typesupport_c.so\n'}
+[23.265897] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/rosmonitoring_interfaces_s__rosidl_typesupport_c.so" to ""\n'}
+[23.267359] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/librosmonitoring_interfaces__rosidl_generator_py.so\n'}
+[23.268978] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/david/husky_ws/install/rosmonitoring_interfaces/lib/librosmonitoring_interfaces__rosidl_generator_py.so" to ""\n'}
+[23.269583] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/msg/MonitorError.idl\n'}
+[23.269784] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/msg/MonitorError.msg\n'}
+[23.269892] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/ament_index/resource_index/package_run_dependencies/rosmonitoring_interfaces\n'}
+[23.269990] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/ament_index/resource_index/parent_prefix_path/rosmonitoring_interfaces\n'}
+[23.270084] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/environment/ament_prefix_path.sh\n'}
+[23.270309] (interfaces) StdoutLine: {'line': b"Listing '/home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces'...\n"}
+[23.270461] (interfaces) StdoutLine: {'line': b"Listing '/home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/msg'...\n"}
+[23.270581] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/environment/ament_prefix_path.dsv\n'}
+[23.270689] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/environment/path.sh\n'}
+[23.270781] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/environment/path.dsv\n'}
+[23.270868] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/local_setup.bash\n'}
+[23.270953] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/local_setup.sh\n'}
+[23.271037] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/local_setup.zsh\n'}
+[23.271122] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/local_setup.dsv\n'}
+[23.271205] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/package.dsv\n'}
+[23.277338] (interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[23.277908] (interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[23.278365] (interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[23.278891] (interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[23.308596] (interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_c.so\n'}
+[23.310274] (-) TimerEvent: {}
+[23.311054] (interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_c.so" to ""\n'}
+[23.327085] (interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/interfaces/lib/libinterfaces__rosidl_generator_py.so\n'}
+[23.327551] (interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/david/husky_ws/install/interfaces/lib/libinterfaces__rosidl_generator_py.so" to ""\n'}
+[23.327818] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/msg/ImuData.idl\n'}
+[23.328029] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/msg/ImuData.msg\n'}
+[23.328229] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/ament_index/resource_index/package_run_dependencies/interfaces\n'}
+[23.328446] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/ament_index/resource_index/parent_prefix_path/interfaces\n'}
+[23.328550] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/environment/ament_prefix_path.sh\n'}
+[23.328622] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/environment/ament_prefix_path.dsv\n'}
+[23.328687] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/environment/path.sh\n'}
+[23.328752] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/environment/path.dsv\n'}
+[23.328988] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/local_setup.bash\n'}
+[23.329318] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/local_setup.sh\n'}
+[23.329669] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/local_setup.zsh\n'}
+[23.330033] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/local_setup.dsv\n'}
+[23.330598] (interfaces) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/interfaces/share/interfaces/package.dsv\n'}
+[23.344380] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/ament_index/resource_index/packages/interfaces\n'}
+[23.344964] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/ament_index/resource_index/packages/rosmonitoring_interfaces\n'}
+[23.410354] (-) TimerEvent: {}
+[23.418947] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_cExport.cmake\n'}
+[23.419169] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[23.420768] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/export_rosmonitoring_interfaces__rosidl_generator_cExport.cmake\n'}
+[23.421514] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/export_rosmonitoring_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[23.441952] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[23.442791] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[23.443634] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/export_rosmonitoring_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[23.444605] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/export_rosmonitoring_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[23.477430] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosmonitoring_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[23.478275] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosmonitoring_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[23.479088] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosmonitoring_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[23.479882] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosmonitoring_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[23.487237] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[23.487942] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[23.488554] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_cExport.cmake\n'}
+[23.489265] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[23.490097] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/export_rosmonitoring_interfaces__rosidl_generator_cppExport.cmake\n'}
+[23.490592] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_cppExport.cmake\n'}
+[23.490954] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/export_rosmonitoring_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[23.491168] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/export_rosmonitoring_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[23.510635] (-) TimerEvent: {}
+[23.520980] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[23.521778] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[23.522463] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosmonitoring_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[23.523095] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosmonitoring_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[23.554807] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[23.555802] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[23.556596] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[23.556873] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[23.557318] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_pyExport.cmake\n'}
+[23.557890] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[23.558164] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[23.558501] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[23.558723] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[23.558921] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[23.559162] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[23.559415] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[23.559627] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[23.559819] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/interfacesConfig.cmake\n'}
+[23.560031] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/interfacesConfig-version.cmake\n'}
+[23.560240] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/package.xml\n'}
+[23.563848] (interfaces) CommandEnded: {'returncode': 0}
+[23.578773] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosmonitoring_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[23.579057] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosmonitoring_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[23.610893] (-) TimerEvent: {}
+[23.612766] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/export_rosmonitoring_interfaces__rosidl_generator_pyExport.cmake\n'}
+[23.613699] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/export_rosmonitoring_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[23.614441] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[23.614925] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[23.615265] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[23.615683] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[23.616012] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[23.616383] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[23.617095] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[23.617630] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosmonitoring_interfacesConfig.cmake\n'}
+[23.617978] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosmonitoring_interfacesConfig-version.cmake\n'}
+[23.618327] (rosmonitoring_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/package.xml\n'}
+[23.711132] (-) TimerEvent: {}
+[23.811979] (-) TimerEvent: {}
+[23.912693] (-) TimerEvent: {}
+[24.013559] (-) TimerEvent: {}
+[24.050655] (interfaces) JobEnded: {'identifier': 'interfaces', 'rc': 0}
+[24.054022] (rosmonitoring_interfaces) CommandEnded: {'returncode': 0}
+[24.113730] (-) TimerEvent: {}
+[24.214437] (-) TimerEvent: {}
+[24.262941] (rosmonitoring_interfaces) JobEnded: {'identifier': 'rosmonitoring_interfaces', 'rc': 0}
+[24.263691] (monitor) JobStarted: {'identifier': 'monitor'}
+[24.314651] (-) TimerEvent: {}
+[24.415138] (-) TimerEvent: {}
+[24.515771] (-) TimerEvent: {}
+[24.616094] (-) TimerEvent: {}
+[24.716396] (-) TimerEvent: {}
+[24.816670] (-) TimerEvent: {}
+[24.916936] (-) TimerEvent: {}
+[25.017222] (-) TimerEvent: {}
+[25.117466] (-) TimerEvent: {}
+[25.217715] (-) TimerEvent: {}
+[25.317980] (-) TimerEvent: {}
+[25.418294] (-) TimerEvent: {}
+[25.518659] (-) TimerEvent: {}
+[25.619082] (-) TimerEvent: {}
+[25.719707] (-) TimerEvent: {}
+[25.820425] (-) TimerEvent: {}
+[25.921148] (-) TimerEvent: {}
+[26.021556] (-) TimerEvent: {}
+[26.121839] (-) TimerEvent: {}
+[26.222189] (-) TimerEvent: {}
+[26.322825] (-) TimerEvent: {}
+[26.423175] (-) TimerEvent: {}
+[26.523678] (-) TimerEvent: {}
+[26.624427] (-) TimerEvent: {}
+[26.725065] (-) TimerEvent: {}
+[26.825363] (-) TimerEvent: {}
+[26.925664] (-) TimerEvent: {}
+[27.026051] (-) TimerEvent: {}
+[27.126656] (-) TimerEvent: {}
+[27.226929] (-) TimerEvent: {}
+[27.327229] (-) TimerEvent: {}
+[27.427598] (-) TimerEvent: {}
+[27.528148] (-) TimerEvent: {}
+[27.628802] (-) TimerEvent: {}
+[27.729350] (-) TimerEvent: {}
+[27.829706] (-) TimerEvent: {}
+[27.930239] (-) TimerEvent: {}
+[28.031166] (-) TimerEvent: {}
+[28.131436] (-) TimerEvent: {}
+[28.231719] (-) TimerEvent: {}
+[28.332024] (-) TimerEvent: {}
+[28.432317] (-) TimerEvent: {}
+[28.532612] (-) TimerEvent: {}
+[28.632921] (-) TimerEvent: {}
+[28.733318] (-) TimerEvent: {}
+[28.833620] (-) TimerEvent: {}
+[28.934058] (-) TimerEvent: {}
+[29.034702] (-) TimerEvent: {}
+[29.135007] (-) TimerEvent: {}
+[29.235304] (-) TimerEvent: {}
+[29.335640] (-) TimerEvent: {}
+[29.436032] (-) TimerEvent: {}
+[29.536680] (-) TimerEvent: {}
+[29.637257] (-) TimerEvent: {}
+[29.737872] (-) TimerEvent: {}
+[29.838198] (-) TimerEvent: {}
+[29.938564] (-) TimerEvent: {}
+[30.038892] (-) TimerEvent: {}
+[30.139346] (-) TimerEvent: {}
+[30.240099] (-) TimerEvent: {}
+[30.340749] (-) TimerEvent: {}
+[30.441043] (-) TimerEvent: {}
+[30.541502] (-) TimerEvent: {}
+[30.642117] (-) TimerEvent: {}
+[30.742378] (-) TimerEvent: {}
+[30.842677] (-) TimerEvent: {}
+[30.942981] (-) TimerEvent: {}
+[31.043481] (-) TimerEvent: {}
+[31.144120] (-) TimerEvent: {}
+[31.244845] (-) TimerEvent: {}
+[31.345439] (-) TimerEvent: {}
+[31.445828] (-) TimerEvent: {}
+[31.546567] (-) TimerEvent: {}
+[31.647169] (-) TimerEvent: {}
+[31.747593] (-) TimerEvent: {}
+[31.848267] (-) TimerEvent: {}
+[31.949009] (-) TimerEvent: {}
+[32.049759] (-) TimerEvent: {}
+[32.150446] (-) TimerEvent: {}
+[32.251133] (-) TimerEvent: {}
+[32.351932] (-) TimerEvent: {}
+[32.452557] (-) TimerEvent: {}
+[32.552886] (-) TimerEvent: {}
+[32.653258] (-) TimerEvent: {}
+[32.753587] (-) TimerEvent: {}
+[32.853987] (-) TimerEvent: {}
+[32.954642] (-) TimerEvent: {}
+[33.054960] (-) TimerEvent: {}
+[33.155432] (-) TimerEvent: {}
+[33.256069] (-) TimerEvent: {}
+[33.356398] (-) TimerEvent: {}
+[33.456673] (-) TimerEvent: {}
+[33.557202] (-) TimerEvent: {}
+[33.658107] (-) TimerEvent: {}
+[33.758882] (-) TimerEvent: {}
+[33.859542] (-) TimerEvent: {}
+[33.959965] (-) TimerEvent: {}
+[34.060321] (-) TimerEvent: {}
+[34.160601] (-) TimerEvent: {}
+[34.260939] (-) TimerEvent: {}
+[34.361244] (-) TimerEvent: {}
+[34.461524] (-) TimerEvent: {}
+[34.561782] (-) TimerEvent: {}
+[34.662033] (-) TimerEvent: {}
+[34.762349] (-) TimerEvent: {}
+[34.862629] (-) TimerEvent: {}
+[34.962921] (-) TimerEvent: {}
+[35.063263] (-) TimerEvent: {}
+[35.163613] (-) TimerEvent: {}
+[35.263920] (-) TimerEvent: {}
+[35.364310] (-) TimerEvent: {}
+[35.464588] (-) TimerEvent: {}
+[35.564915] (-) TimerEvent: {}
+[35.665444] (-) TimerEvent: {}
+[35.765768] (-) TimerEvent: {}
+[35.866170] (-) TimerEvent: {}
+[35.966486] (-) TimerEvent: {}
+[36.066801] (-) TimerEvent: {}
+[36.167096] (-) TimerEvent: {}
+[36.267906] (-) TimerEvent: {}
+[36.368359] (-) TimerEvent: {}
+[36.468701] (-) TimerEvent: {}
+[36.569058] (-) TimerEvent: {}
+[36.669455] (-) TimerEvent: {}
+[36.743323] (monitor) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/monitor', 'build', '--build-base', '/home/david/husky_ws/build/monitor/build', 'install', '--record', '/home/david/husky_ws/build/monitor/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/david/husky_ws/src/monitor', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'david', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/david/husky_ws/install/rosmonitoring_interfaces/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/david', 'OLDPWD': '/home/david', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2851', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'david', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'david', 'TERM': 'xterm-256color', 'GAZEBO_MODEL_PATH': '/opt/ros/jazzy/share/', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/david/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/david-GT70-2PC:@/tmp/.ICE-unix/2653,unix/david-GT70-2PC:/tmp/.ICE-unix/2653', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/8b06f13d_d068_40ed_ad64_1f55fe8ce644', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.S7ZLB3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.145', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/david/husky_ws/install/rosmonitoring_interfaces:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'IGN_GAZEBO_RESOURCE_PATH': '/opt/ros/jazzy/share', 'GSK_RENDERER': 'gl', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/david/husky_ws/build/monitor', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/david/husky_ws/build/monitor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/david/husky_ws/install/monitor/lib/python3.12/site-packages:/home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/david/husky_ws/install/rosmonitoring_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[36.750455] (data_sensor) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/data_sensor', 'build', '--build-base', '/home/david/husky_ws/build/data_sensor/build', 'install', '--record', '/home/david/husky_ws/build/data_sensor/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/david/husky_ws/src/data_sensor', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'david', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/david', 'OLDPWD': '/home/david', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2851', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'david', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'david', 'TERM': 'xterm-256color', 'GAZEBO_MODEL_PATH': '/opt/ros/jazzy/share/', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/david/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/david-GT70-2PC:@/tmp/.ICE-unix/2653,unix/david-GT70-2PC:/tmp/.ICE-unix/2653', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/8b06f13d_d068_40ed_ad64_1f55fe8ce644', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.S7ZLB3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.145', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'IGN_GAZEBO_RESOURCE_PATH': '/opt/ros/jazzy/share', 'GSK_RENDERER': 'gl', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/david/husky_ws/build/data_sensor', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/david/husky_ws/build/data_sensor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/david/husky_ws/install/data_sensor/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[36.769572] (-) TimerEvent: {}
+[36.869821] (-) TimerEvent: {}
+[36.970070] (-) TimerEvent: {}
+[37.070343] (-) TimerEvent: {}
+[37.136896] (data_sensor) StdoutLine: {'line': b'running egg_info\n'}
+[37.145651] (monitor) StdoutLine: {'line': b'running egg_info\n'}
+[37.167186] (data_sensor) StdoutLine: {'line': b'writing ../../build/data_sensor/data_sensor.egg-info/PKG-INFO\n'}
+[37.170427] (-) TimerEvent: {}
+[37.178944] (data_sensor) StdoutLine: {'line': b'writing dependency_links to ../../build/data_sensor/data_sensor.egg-info/dependency_links.txt\n'}
+[37.179270] (data_sensor) StdoutLine: {'line': b'writing entry points to ../../build/data_sensor/data_sensor.egg-info/entry_points.txt\n'}
+[37.179462] (data_sensor) StdoutLine: {'line': b'writing requirements to ../../build/data_sensor/data_sensor.egg-info/requires.txt\n'}
+[37.179641] (data_sensor) StdoutLine: {'line': b'writing top-level names to ../../build/data_sensor/data_sensor.egg-info/top_level.txt\n'}
+[37.189324] (monitor) StdoutLine: {'line': b'writing ../../build/monitor/monitor.egg-info/PKG-INFO\n'}
+[37.189817] (monitor) StdoutLine: {'line': b'writing dependency_links to ../../build/monitor/monitor.egg-info/dependency_links.txt\n'}
+[37.190026] (monitor) StdoutLine: {'line': b'writing entry points to ../../build/monitor/monitor.egg-info/entry_points.txt\n'}
+[37.190167] (monitor) StdoutLine: {'line': b'writing requirements to ../../build/monitor/monitor.egg-info/requires.txt\n'}
+[37.190304] (monitor) StdoutLine: {'line': b'writing top-level names to ../../build/monitor/monitor.egg-info/top_level.txt\n'}
+[37.251623] (data_sensor) StdoutLine: {'line': b"reading manifest file '../../build/data_sensor/data_sensor.egg-info/SOURCES.txt'\n"}
+[37.266153] (data_sensor) StdoutLine: {'line': b"writing manifest file '../../build/data_sensor/data_sensor.egg-info/SOURCES.txt'\n"}
+[37.266455] (data_sensor) StdoutLine: {'line': b'running build\n'}
+[37.266633] (data_sensor) StdoutLine: {'line': b'running build_py\n'}
+[37.266885] (data_sensor) StdoutLine: {'line': b'running install\n'}
+[37.270515] (-) TimerEvent: {}
+[37.275439] (monitor) StdoutLine: {'line': b"reading manifest file '../../build/monitor/monitor.egg-info/SOURCES.txt'\n"}
+[37.276670] (data_sensor) StdoutLine: {'line': b'running install_lib\n'}
+[37.279318] (monitor) StdoutLine: {'line': b"writing manifest file '../../build/monitor/monitor.egg-info/SOURCES.txt'\n"}
+[37.279717] (monitor) StdoutLine: {'line': b'running build\n'}
+[37.279940] (monitor) StdoutLine: {'line': b'running build_py\n'}
+[37.280176] (monitor) StdoutLine: {'line': b'running install\n'}
+[37.289346] (monitor) StdoutLine: {'line': b'running install_lib\n'}
+[37.320032] (data_sensor) StdoutLine: {'line': b'running install_data\n'}
+[37.320702] (data_sensor) StdoutLine: {'line': b'running install_egg_info\n'}
+[37.335123] (monitor) StdoutLine: {'line': b'running install_data\n'}
+[37.335408] (monitor) StdoutLine: {'line': b'running install_egg_info\n'}
+[37.361910] (data_sensor) StdoutLine: {'line': b"removing '/home/david/husky_ws/install/data_sensor/lib/python3.12/site-packages/data_sensor-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[37.362311] (data_sensor) StdoutLine: {'line': b'Copying ../../build/data_sensor/data_sensor.egg-info to /home/david/husky_ws/install/data_sensor/lib/python3.12/site-packages/data_sensor-0.0.0-py3.12.egg-info\n'}
+[37.370630] (-) TimerEvent: {}
+[37.375843] (monitor) StdoutLine: {'line': b"removing '/home/david/husky_ws/install/monitor/lib/python3.12/site-packages/monitor-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[37.376268] (monitor) StdoutLine: {'line': b'Copying ../../build/monitor/monitor.egg-info to /home/david/husky_ws/install/monitor/lib/python3.12/site-packages/monitor-0.0.0-py3.12.egg-info\n'}
+[37.380754] (data_sensor) StdoutLine: {'line': b'running install_scripts\n'}
+[37.400747] (monitor) StdoutLine: {'line': b'running install_scripts\n'}
+[37.470746] (-) TimerEvent: {}
+[37.571012] (-) TimerEvent: {}
+[37.587338] (data_sensor) StdoutLine: {'line': b'Installing distance_sensor_node script to /home/david/husky_ws/install/data_sensor/lib/data_sensor\n'}
+[37.587589] (data_sensor) StdoutLine: {'line': b'Installing husky_imu_subscriber script to /home/david/husky_ws/install/data_sensor/lib/data_sensor\n'}
+[37.587908] (data_sensor) StdoutLine: {'line': b"writing list of installed files to '/home/david/husky_ws/build/data_sensor/install.log'\n"}
+[37.620909] (monitor) StdoutLine: {'line': b'Installing imu_husky_monitor script to /home/david/husky_ws/install/monitor/lib/monitor\n'}
+[37.621167] (monitor) StdoutLine: {'line': b'Installing lidar_husky_monitor script to /home/david/husky_ws/install/monitor/lib/monitor\n'}
+[37.621547] (monitor) StdoutLine: {'line': b"writing list of installed files to '/home/david/husky_ws/build/monitor/install.log'\n"}
+[37.630776] (data_sensor) CommandEnded: {'returncode': 0}
+[37.663069] (data_sensor) JobEnded: {'identifier': 'data_sensor', 'rc': 0}
+[37.664802] (launch_husky) JobStarted: {'identifier': 'launch_husky'}
+[37.671299] (-) TimerEvent: {}
+[37.672164] (monitor) CommandEnded: {'returncode': 0}
+[37.679594] (monitor) JobEnded: {'identifier': 'monitor', 'rc': 0}
+[37.680730] (launch_husky) JobProgress: {'identifier': 'launch_husky', 'progress': 'cmake'}
+[37.697562] (launch_husky) JobProgress: {'identifier': 'launch_husky', 'progress': 'build'}
+[37.697858] (launch_husky) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/david/husky_ws/build/launch_husky', '--', '-j8', '-l8'], 'cwd': '/home/david/husky_ws/build/launch_husky', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'david', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/david', 'OLDPWD': '/home/david', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2851', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'david', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'david', 'TERM': 'xterm-256color', 'GAZEBO_MODEL_PATH': '/opt/ros/jazzy/share/', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/david/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/david-GT70-2PC:@/tmp/.ICE-unix/2653,unix/david-GT70-2PC:/tmp/.ICE-unix/2653', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/8b06f13d_d068_40ed_ad64_1f55fe8ce644', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.S7ZLB3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.145', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/david/husky_ws/install/data_sensor:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'IGN_GAZEBO_RESOURCE_PATH': '/opt/ros/jazzy/share', 'GSK_RENDERER': 'gl', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/david/husky_ws/build/launch_husky', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/david/husky_ws/install/data_sensor/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[37.771384] (-) TimerEvent: {}
+[37.795694] (launch_husky) CommandEnded: {'returncode': 0}
+[37.853867] (launch_husky) JobProgress: {'identifier': 'launch_husky', 'progress': 'install'}
+[37.855674] (launch_husky) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/david/husky_ws/build/launch_husky'], 'cwd': '/home/david/husky_ws/build/launch_husky', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'david', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/david', 'OLDPWD': '/home/david', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2851', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'david', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'david', 'TERM': 'xterm-256color', 'GAZEBO_MODEL_PATH': '/opt/ros/jazzy/share/', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/david/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/david-GT70-2PC:@/tmp/.ICE-unix/2653,unix/david-GT70-2PC:/tmp/.ICE-unix/2653', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/8b06f13d_d068_40ed_ad64_1f55fe8ce644', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.S7ZLB3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.145', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/david/husky_ws/install/data_sensor:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'IGN_GAZEBO_RESOURCE_PATH': '/opt/ros/jazzy/share', 'GSK_RENDERER': 'gl', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/david/husky_ws/build/launch_husky', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/david/husky_ws/install/data_sensor/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[37.871483] (-) TimerEvent: {}
+[37.875135] (launch_husky) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[37.875418] (launch_husky) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/launch_husky/share/launch_husky/launch\n'}
+[37.895073] (launch_husky) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/launch_husky/share/launch_husky/launch/monitor.husky.py\n'}
+[37.895521] (launch_husky) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/launch_husky/share/ament_index/resource_index/package_run_dependencies/launch_husky\n'}
+[37.895788] (launch_husky) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/launch_husky/share/ament_index/resource_index/parent_prefix_path/launch_husky\n'}
+[37.896114] (launch_husky) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/launch_husky/share/launch_husky/environment/ament_prefix_path.sh\n'}
+[37.896268] (launch_husky) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/launch_husky/share/launch_husky/environment/ament_prefix_path.dsv\n'}
+[37.896481] (launch_husky) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/launch_husky/share/launch_husky/environment/path.sh\n'}
+[37.896675] (launch_husky) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/launch_husky/share/launch_husky/environment/path.dsv\n'}
+[37.896931] (launch_husky) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/launch_husky/share/launch_husky/local_setup.bash\n'}
+[37.897195] (launch_husky) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/launch_husky/share/launch_husky/local_setup.sh\n'}
+[37.897400] (launch_husky) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/launch_husky/share/launch_husky/local_setup.zsh\n'}
+[37.897573] (launch_husky) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/launch_husky/share/launch_husky/local_setup.dsv\n'}
+[37.897747] (launch_husky) StdoutLine: {'line': b'-- Installing: /home/david/husky_ws/install/launch_husky/share/launch_husky/package.dsv\n'}
+[37.897873] (launch_husky) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/launch_husky/share/ament_index/resource_index/packages/launch_husky\n'}
+[37.897996] (launch_husky) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/launch_husky/share/launch_husky/cmake/launch_huskyConfig.cmake\n'}
+[37.898115] (launch_husky) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/launch_husky/share/launch_husky/cmake/launch_huskyConfig-version.cmake\n'}
+[37.898245] (launch_husky) StdoutLine: {'line': b'-- Up-to-date: /home/david/husky_ws/install/launch_husky/share/launch_husky/package.xml\n'}
+[37.899764] (launch_husky) CommandEnded: {'returncode': 0}
+[37.914829] (launch_husky) JobEnded: {'identifier': 'launch_husky', 'rc': 0}
+[37.915766] (-) EventReactorShutdown: {}

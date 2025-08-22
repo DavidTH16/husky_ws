@@ -1,0 +1,28 @@
+[14.469s] Invoking command in '/home/david/husky_ws/src/data_sensor': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/david/husky_ws/build/data_sensor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/david/husky_ws/install/data_sensor/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/data_sensor build --build-base /home/david/husky_ws/build/data_sensor/build install --record /home/david/husky_ws/build/data_sensor/install.log --single-version-externally-managed install_data
+[15.206s] running egg_info
+[15.267s] writing ../../build/data_sensor/data_sensor.egg-info/PKG-INFO
+[15.269s] writing dependency_links to ../../build/data_sensor/data_sensor.egg-info/dependency_links.txt
+[15.269s] writing entry points to ../../build/data_sensor/data_sensor.egg-info/entry_points.txt
+[15.269s] writing requirements to ../../build/data_sensor/data_sensor.egg-info/requires.txt
+[15.269s] writing top-level names to ../../build/data_sensor/data_sensor.egg-info/top_level.txt
+[15.369s] reading manifest file '../../build/data_sensor/data_sensor.egg-info/SOURCES.txt'
+[15.398s] writing manifest file '../../build/data_sensor/data_sensor.egg-info/SOURCES.txt'
+[15.399s] running build
+[15.399s] running build_py
+[15.400s] copying data_sensor/lidar_data_listener.py -> /home/david/husky_ws/build/data_sensor/build/lib/data_sensor
+[15.400s] copying data_sensor/imu_data_listener.py -> /home/david/husky_ws/build/data_sensor/build/lib/data_sensor
+[15.400s] running install
+[15.411s] running install_lib
+[15.454s] copying /home/david/husky_ws/build/data_sensor/build/lib/data_sensor/lidar_data_listener.py -> /home/david/husky_ws/install/data_sensor/lib/python3.12/site-packages/data_sensor
+[15.455s] copying /home/david/husky_ws/build/data_sensor/build/lib/data_sensor/imu_data_listener.py -> /home/david/husky_ws/install/data_sensor/lib/python3.12/site-packages/data_sensor
+[15.456s] byte-compiling /home/david/husky_ws/install/data_sensor/lib/python3.12/site-packages/data_sensor/lidar_data_listener.py to lidar_data_listener.cpython-312.pyc
+[15.468s] byte-compiling /home/david/husky_ws/install/data_sensor/lib/python3.12/site-packages/data_sensor/imu_data_listener.py to imu_data_listener.cpython-312.pyc
+[15.478s] running install_data
+[15.478s] running install_egg_info
+[15.526s] removing '/home/david/husky_ws/install/data_sensor/lib/python3.12/site-packages/data_sensor-0.0.0-py3.12.egg-info' (and everything under it)
+[15.527s] Copying ../../build/data_sensor/data_sensor.egg-info to /home/david/husky_ws/install/data_sensor/lib/python3.12/site-packages/data_sensor-0.0.0-py3.12.egg-info
+[15.545s] running install_scripts
+[15.870s] Installing distance_sensor_node script to /home/david/husky_ws/install/data_sensor/lib/data_sensor
+[15.872s] Installing husky_imu_subscriber script to /home/david/husky_ws/install/data_sensor/lib/data_sensor
+[15.873s] writing list of installed files to '/home/david/husky_ws/build/data_sensor/install.log'
+[15.944s] Invoked command in '/home/david/husky_ws/src/data_sensor' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/david/husky_ws/build/data_sensor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/david/husky_ws/install/data_sensor/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/data_sensor build --build-base /home/david/husky_ws/build/data_sensor/build install --record /home/david/husky_ws/build/data_sensor/install.log --single-version-externally-managed install_data

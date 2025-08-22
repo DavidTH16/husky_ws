@@ -1,0 +1,16 @@
+LICENSE
+package.xml
+setup.cfg
+setup.py
+../../build/launch_husky/launch_husky.egg-info/PKG-INFO
+../../build/launch_husky/launch_husky.egg-info/SOURCES.txt
+../../build/launch_husky/launch_husky.egg-info/dependency_links.txt
+../../build/launch_husky/launch_husky.egg-info/requires.txt
+../../build/launch_husky/launch_husky.egg-info/top_level.txt
+../../build/launch_husky/launch_husky.egg-info/zip-safe
+launch_husky/__init__.py
+launch_husky/monitor.husky.py
+resource/launch_husky
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py

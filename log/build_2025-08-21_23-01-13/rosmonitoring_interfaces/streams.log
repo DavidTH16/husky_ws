@@ -1,0 +1,147 @@
+[1.229s] Invoking command in '/home/david/husky_ws/build/rosmonitoring_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/david/husky_ws/install/monitor:/home/david/husky_ws/install/data_sensor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/david/husky_ws/build/rosmonitoring_interfaces -- -j8 -l8
+[1.705s] [  2%] Built target rosmonitoring_interfaces__rosidl_generator_type_description
+[1.881s] [  5%] Built target rosmonitoring_interfaces__cpp
+[1.920s] [ 20%] Built target rosmonitoring_interfaces__rosidl_generator_c
+[2.168s] [ 29%] Built target rosmonitoring_interfaces__rosidl_typesupport_introspection_c
+[2.189s] [ 38%] Built target rosmonitoring_interfaces__rosidl_typesupport_c
+[2.209s] [ 38%] Built target ament_cmake_python_copy_rosmonitoring_interfaces
+[2.225s] [ 55%] Built target rosmonitoring_interfaces__rosidl_typesupport_cpp
+[2.225s] [ 55%] Built target rosmonitoring_interfaces__rosidl_typesupport_introspection_cpp
+[2.230s] [ 64%] Built target rosmonitoring_interfaces__rosidl_typesupport_fastrtps_c
+[2.245s] [ 73%] Built target rosmonitoring_interfaces__rosidl_typesupport_fastrtps_cpp
+[2.277s] [ 73%] Built target rosmonitoring_interfaces
+[2.374s] [ 76%] Built target rosmonitoring_interfaces__py
+[2.517s] [ 82%] Built target rosmonitoring_interfaces__rosidl_generator_py
+[2.787s] [ 88%] Built target rosmonitoring_interfaces_s__rosidl_typesupport_c
+[2.808s] [ 94%] Built target rosmonitoring_interfaces_s__rosidl_typesupport_introspection_c
+[2.810s] [100%] Built target rosmonitoring_interfaces_s__rosidl_typesupport_fastrtps_c
+[2.813s] running egg_info
+[2.874s] writing rosmonitoring_interfaces.egg-info/PKG-INFO
+[2.875s] writing dependency_links to rosmonitoring_interfaces.egg-info/dependency_links.txt
+[2.875s] writing top-level names to rosmonitoring_interfaces.egg-info/top_level.txt
+[3.031s] reading manifest file 'rosmonitoring_interfaces.egg-info/SOURCES.txt'
+[3.032s] writing manifest file 'rosmonitoring_interfaces.egg-info/SOURCES.txt'
+[3.091s] [100%] Built target ament_cmake_python_build_rosmonitoring_interfaces_egg
+[3.106s] Invoked command in '/home/david/husky_ws/build/rosmonitoring_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/david/husky_ws/install/monitor:/home/david/husky_ws/install/data_sensor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/david/husky_ws/build/rosmonitoring_interfaces -- -j8 -l8
+[3.381s] Invoking command in '/home/david/husky_ws/build/rosmonitoring_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/david/husky_ws/install/monitor:/home/david/husky_ws/install/data_sensor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/david/husky_ws/build/rosmonitoring_interfaces
+[3.406s] -- Install configuration: ""
+[3.406s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/ament_index/resource_index/rosidl_interfaces/rosmonitoring_interfaces
+[3.406s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/msg/MonitorError.json
+[3.407s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces
+[3.407s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg
+[3.407s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail
+[3.407s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__type_support.c
+[3.407s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__functions.h
+[3.407s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__functions.c
+[3.407s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__description.c
+[3.407s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__type_support.h
+[3.408s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__struct.h
+[3.408s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/monitor_error.h
+[3.408s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/rosidl_generator_c__visibility_control.h
+[3.408s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/environment/library_path.sh
+[3.408s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/environment/library_path.dsv
+[3.408s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/librosmonitoring_interfaces__rosidl_generator_c.so
+[3.408s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces
+[3.408s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg
+[3.409s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail
+[3.409s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__rosidl_typesupport_fastrtps_c.h
+[3.409s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[3.409s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/librosmonitoring_interfaces__rosidl_typesupport_fastrtps_c.so
+[3.409s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces
+[3.409s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg
+[3.409s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail
+[3.409s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__type_support.c
+[3.410s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__rosidl_typesupport_introspection_c.h
+[3.410s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[3.410s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/librosmonitoring_interfaces__rosidl_typesupport_introspection_c.so
+[3.410s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/librosmonitoring_interfaces__rosidl_typesupport_c.so
+[3.410s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces
+[3.410s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg
+[3.410s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail
+[3.410s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__traits.hpp
+[3.411s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__builder.hpp
+[3.411s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__struct.hpp
+[3.411s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__type_support.hpp
+[3.411s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[3.411s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/monitor_error.hpp
+[3.411s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces
+[3.411s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg
+[3.411s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail
+[3.411s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__rosidl_typesupport_fastrtps_cpp.hpp
+[3.412s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/dds_fastrtps
+[3.412s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[3.412s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/librosmonitoring_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[3.412s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces
+[3.412s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg
+[3.412s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail
+[3.412s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__type_support.cpp
+[3.412s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/include/rosmonitoring_interfaces/rosmonitoring_interfaces/msg/detail/monitor_error__rosidl_typesupport_introspection_cpp.hpp
+[3.412s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/librosmonitoring_interfaces__rosidl_typesupport_introspection_cpp.so
+[3.412s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/librosmonitoring_interfaces__rosidl_typesupport_cpp.so
+[3.412s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/environment/pythonpath.sh
+[3.413s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/environment/pythonpath.dsv
+[3.413s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces-0.0.0-py3.12.egg-info
+[3.413s] -- Installing: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces-0.0.0-py3.12.egg-info/PKG-INFO
+[3.413s] -- Installing: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt
+[3.413s] -- Installing: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces-0.0.0-py3.12.egg-info/top_level.txt
+[3.413s] -- Installing: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt
+[3.413s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces
+[3.414s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/rosmonitoring_interfaces_s__rosidl_typesupport_introspection_c.so
+[3.414s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/msg
+[3.414s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/msg/_monitor_error_s.c
+[3.414s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/msg/__init__.py
+[3.414s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/msg/_monitor_error.py
+[3.420s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/_rosmonitoring_interfaces_s.ep.rosidl_typesupport_c.c
+[3.421s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/rosmonitoring_interfaces_s__rosidl_typesupport_c.so
+[3.421s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/_rosmonitoring_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[3.421s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/_rosmonitoring_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[3.421s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/__init__.py
+[3.421s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/rosmonitoring_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[3.522s] Listing '/home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces'...
+[3.522s] Listing '/home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/msg'...
+[3.533s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/rosmonitoring_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[3.534s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/rosmonitoring_interfaces_s__rosidl_typesupport_introspection_c.so
+[3.541s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages/rosmonitoring_interfaces/rosmonitoring_interfaces_s__rosidl_typesupport_c.so
+[3.541s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/lib/librosmonitoring_interfaces__rosidl_generator_py.so
+[3.542s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/msg/MonitorError.idl
+[3.543s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/msg/MonitorError.msg
+[3.543s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/ament_index/resource_index/package_run_dependencies/rosmonitoring_interfaces
+[3.543s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/ament_index/resource_index/parent_prefix_path/rosmonitoring_interfaces
+[3.543s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/environment/ament_prefix_path.sh
+[3.543s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/environment/ament_prefix_path.dsv
+[3.543s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/environment/path.sh
+[3.544s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/environment/path.dsv
+[3.544s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/local_setup.bash
+[3.544s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/local_setup.sh
+[3.544s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/local_setup.zsh
+[3.544s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/local_setup.dsv
+[3.545s] -- Installing: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/package.dsv
+[3.584s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/ament_index/resource_index/packages/rosmonitoring_interfaces
+[3.595s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/export_rosmonitoring_interfaces__rosidl_generator_cExport.cmake
+[3.595s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/export_rosmonitoring_interfaces__rosidl_generator_cExport-noconfig.cmake
+[3.606s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/export_rosmonitoring_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[3.606s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/export_rosmonitoring_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[3.640s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosmonitoring_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[3.640s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosmonitoring_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[3.673s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosmonitoring_interfaces__rosidl_typesupport_cExport.cmake
+[3.673s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosmonitoring_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[3.673s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/export_rosmonitoring_interfaces__rosidl_generator_cppExport.cmake
+[3.674s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/export_rosmonitoring_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[3.674s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/export_rosmonitoring_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[3.674s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosmonitoring_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[3.674s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosmonitoring_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[3.675s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosmonitoring_interfaces__rosidl_typesupport_cppExport.cmake
+[3.675s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosmonitoring_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[3.675s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/export_rosmonitoring_interfaces__rosidl_generator_pyExport.cmake
+[3.675s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/export_rosmonitoring_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[3.676s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosidl_cmake-extras.cmake
+[3.676s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.676s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[3.676s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[3.676s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[3.677s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.677s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[3.677s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosmonitoring_interfacesConfig.cmake
+[3.677s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/cmake/rosmonitoring_interfacesConfig-version.cmake
+[3.677s] -- Up-to-date: /home/david/husky_ws/install/rosmonitoring_interfaces/share/rosmonitoring_interfaces/package.xml
+[3.682s] Invoked command in '/home/david/husky_ws/build/rosmonitoring_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/david/husky_ws/install/monitor:/home/david/husky_ws/install/data_sensor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/david/husky_ws/build/rosmonitoring_interfaces

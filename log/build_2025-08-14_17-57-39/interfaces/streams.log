@@ -1,0 +1,147 @@
+[0.335s] Invoking command in '/home/david/husky_ws/build/interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/david/husky_ws/install/monitor:/home/david/husky_ws/install/data_sensor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/david/husky_ws/build/interfaces -- -j8 -l8
+[0.404s] [  2%] Built target interfaces__rosidl_generator_type_description
+[0.432s] [  2%] Built target ament_cmake_python_copy_interfaces
+[0.460s] [ 17%] Built target interfaces__rosidl_generator_c
+[0.467s] [ 20%] Built target interfaces__cpp
+[0.565s] [ 29%] Built target interfaces__rosidl_typesupport_introspection_c
+[0.565s] [ 38%] Built target interfaces__rosidl_typesupport_fastrtps_cpp
+[0.569s] [ 47%] Built target interfaces__rosidl_typesupport_cpp
+[0.573s] [ 55%] Built target interfaces__rosidl_typesupport_c
+[0.580s] [ 64%] Built target interfaces__rosidl_typesupport_fastrtps_c
+[0.588s] [ 73%] Built target interfaces__rosidl_typesupport_introspection_cpp
+[0.636s] [ 73%] Built target interfaces
+[0.682s] [ 76%] Built target interfaces__py
+[0.732s] [ 82%] Built target interfaces__rosidl_generator_py
+[0.791s] [ 88%] Built target interfaces_s__rosidl_typesupport_fastrtps_c
+[0.794s] [ 94%] Built target interfaces_s__rosidl_typesupport_c
+[0.807s] [100%] Built target interfaces_s__rosidl_typesupport_introspection_c
+[1.040s] running egg_info
+[1.101s] writing interfaces.egg-info/PKG-INFO
+[1.103s] writing dependency_links to interfaces.egg-info/dependency_links.txt
+[1.103s] writing top-level names to interfaces.egg-info/top_level.txt
+[1.279s] reading manifest file 'interfaces.egg-info/SOURCES.txt'
+[1.280s] writing manifest file 'interfaces.egg-info/SOURCES.txt'
+[1.348s] [100%] Built target ament_cmake_python_build_interfaces_egg
+[1.366s] Invoked command in '/home/david/husky_ws/build/interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/david/husky_ws/install/monitor:/home/david/husky_ws/install/data_sensor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/david/husky_ws/build/interfaces -- -j8 -l8
+[1.381s] Invoking command in '/home/david/husky_ws/build/interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/david/husky_ws/install/monitor:/home/david/husky_ws/install/data_sensor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/david/husky_ws/build/interfaces
+[1.393s] -- Install configuration: ""
+[1.393s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/ament_index/resource_index/rosidl_interfaces/interfaces
+[1.393s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/msg/ImuData.json
+[1.394s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces
+[1.394s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg
+[1.394s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail
+[1.395s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__functions.c
+[1.395s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__struct.h
+[1.395s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__description.c
+[1.395s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__type_support.c
+[1.395s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__type_support.h
+[1.396s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__functions.h
+[1.396s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/imu_data.h
+[1.396s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/rosidl_generator_c__visibility_control.h
+[1.396s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/environment/library_path.sh
+[1.397s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/environment/library_path.dsv
+[1.397s] -- Up-to-date: /home/david/husky_ws/install/interfaces/lib/libinterfaces__rosidl_generator_c.so
+[1.397s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces
+[1.398s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg
+[1.398s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail
+[1.398s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__rosidl_typesupport_fastrtps_c.h
+[1.398s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.398s] -- Up-to-date: /home/david/husky_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_fastrtps_c.so
+[1.399s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces
+[1.399s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg
+[1.399s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail
+[1.399s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__rosidl_typesupport_introspection_c.h
+[1.399s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__type_support.c
+[1.399s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.400s] -- Up-to-date: /home/david/husky_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_introspection_c.so
+[1.400s] -- Up-to-date: /home/david/husky_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_c.so
+[1.400s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces
+[1.400s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg
+[1.400s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail
+[1.400s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__traits.hpp
+[1.400s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__struct.hpp
+[1.401s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__type_support.hpp
+[1.408s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__builder.hpp
+[1.409s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/imu_data.hpp
+[1.409s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.409s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces
+[1.409s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg
+[1.409s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail
+[1.409s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/dds_fastrtps
+[1.410s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__rosidl_typesupport_fastrtps_cpp.hpp
+[1.410s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.410s] -- Up-to-date: /home/david/husky_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_fastrtps_cpp.so
+[1.410s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces
+[1.410s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg
+[1.410s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail
+[1.411s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__type_support.cpp
+[1.411s] -- Up-to-date: /home/david/husky_ws/install/interfaces/include/interfaces/interfaces/msg/detail/imu_data__rosidl_typesupport_introspection_cpp.hpp
+[1.414s] -- Up-to-date: /home/david/husky_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_introspection_cpp.so
+[1.414s] -- Up-to-date: /home/david/husky_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_cpp.so
+[1.414s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/environment/pythonpath.sh
+[1.416s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/environment/pythonpath.dsv
+[1.416s] -- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces-0.0.0-py3.12.egg-info
+[1.416s] -- Installing: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces-0.0.0-py3.12.egg-info/PKG-INFO
+[1.416s] -- Installing: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces-0.0.0-py3.12.egg-info/SOURCES.txt
+[1.417s] -- Installing: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces-0.0.0-py3.12.egg-info/top_level.txt
+[1.417s] -- Installing: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces-0.0.0-py3.12.egg-info/dependency_links.txt
+[1.417s] -- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces
+[1.417s] -- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_introspection_c.so
+[1.418s] -- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_c.so
+[1.418s] -- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/msg
+[1.418s] -- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_imu_data.py
+[1.418s] -- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/msg/_imu_data_s.c
+[1.418s] -- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/msg/__init__.py
+[1.418s] -- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_fastrtps_c.so
+[1.419s] -- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[1.419s] -- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/__init__.py
+[1.419s] -- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/_interfaces_s.ep.rosidl_typesupport_c.c
+[1.433s] -- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.469s] Listing '/home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces'...
+[1.469s] Listing '/home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/msg'...
+[1.477s] -- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_fastrtps_c.so
+[1.478s] -- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_introspection_c.so
+[1.478s] -- Up-to-date: /home/david/husky_ws/install/interfaces/lib/python3.12/site-packages/interfaces/interfaces_s__rosidl_typesupport_c.so
+[1.479s] -- Up-to-date: /home/david/husky_ws/install/interfaces/lib/libinterfaces__rosidl_generator_py.so
+[1.479s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/msg/ImuData.idl
+[1.479s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/msg/ImuData.msg
+[1.479s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/ament_index/resource_index/package_run_dependencies/interfaces
+[1.480s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/ament_index/resource_index/parent_prefix_path/interfaces
+[1.480s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/environment/ament_prefix_path.sh
+[1.480s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/environment/ament_prefix_path.dsv
+[1.480s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/environment/path.sh
+[1.481s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/environment/path.dsv
+[1.481s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/local_setup.bash
+[1.481s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/local_setup.sh
+[1.481s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/local_setup.zsh
+[1.481s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/local_setup.dsv
+[1.482s] -- Installing: /home/david/husky_ws/install/interfaces/share/interfaces/package.dsv
+[1.482s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/ament_index/resource_index/packages/interfaces
+[1.482s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_cExport.cmake
+[1.482s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_cExport-noconfig.cmake
+[1.483s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[1.483s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.483s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_introspection_cExport.cmake
+[1.483s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.484s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_cExport.cmake
+[1.484s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[1.484s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_cppExport.cmake
+[1.484s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.485s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.485s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[1.485s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.485s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_cppExport.cmake
+[1.485s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[1.486s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_pyExport.cmake
+[1.486s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[1.486s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/rosidl_cmake-extras.cmake
+[1.486s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.486s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[1.486s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[1.487s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.487s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.487s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.487s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/interfacesConfig.cmake
+[1.487s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/cmake/interfacesConfig-version.cmake
+[1.487s] -- Up-to-date: /home/david/husky_ws/install/interfaces/share/interfaces/package.xml
+[1.489s] Invoked command in '/home/david/husky_ws/build/interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/david/husky_ws/install/monitor:/home/david/husky_ws/install/data_sensor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/david/husky_ws/build/interfaces

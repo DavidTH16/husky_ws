@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-90fcb8734ddf5397ecf5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "rosmonitoring_interfaces__py",
+					"jsonFile" : "directory-rosmonitoring_interfaces__py-4bf95d4d21961dcf52dd.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/david/husky_ws/build/rosmonitoring_interfaces/rosmonitoring_interfaces__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "rosmonitoring_interfaces",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_rosmonitoring_interfaces_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_rosmonitoring_interfaces_egg-d9198b68118c31039e8f.json",
+					"name" : "ament_cmake_python_build_rosmonitoring_interfaces_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_rosmonitoring_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_rosmonitoring_interfaces-de0345ccd98b5f4efba7.json",
+					"name" : "ament_cmake_python_copy_rosmonitoring_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosmonitoring_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosmonitoring_interfaces-6ec20d4ebf236ed584b8.json",
+					"name" : "rosmonitoring_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosmonitoring_interfaces__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosmonitoring_interfaces__cpp-f9f4db6200b58ce88404.json",
+					"name" : "rosmonitoring_interfaces__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "rosmonitoring_interfaces__py::@24ab5a44d6ff32de9fd5",
+					"jsonFile" : "target-rosmonitoring_interfaces__py-60dff55db7fa357c03be.json",
+					"name" : "rosmonitoring_interfaces__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosmonitoring_interfaces__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosmonitoring_interfaces__rosidl_generator_c-7db8c833ccf626b2023d.json",
+					"name" : "rosmonitoring_interfaces__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosmonitoring_interfaces__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosmonitoring_interfaces__rosidl_generator_py-363d3ba4d320b5657f88.json",
+					"name" : "rosmonitoring_interfaces__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosmonitoring_interfaces__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosmonitoring_interfaces__rosidl_generator_type_description-44e408ab688252af9a7e.json",
+					"name" : "rosmonitoring_interfaces__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosmonitoring_interfaces__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosmonitoring_interfaces__rosidl_typesupport_c-eed5857e5898aa609141.json",
+					"name" : "rosmonitoring_interfaces__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosmonitoring_interfaces__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosmonitoring_interfaces__rosidl_typesupport_cpp-edb4d90b345125eb5eb5.json",
+					"name" : "rosmonitoring_interfaces__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosmonitoring_interfaces__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosmonitoring_interfaces__rosidl_typesupport_fastrtps_c-5afec697171052cca0a6.json",
+					"name" : "rosmonitoring_interfaces__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosmonitoring_interfaces__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosmonitoring_interfaces__rosidl_typesupport_fastrtps_cpp-7825e023d50cc71d6f8f.json",
+					"name" : "rosmonitoring_interfaces__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosmonitoring_interfaces__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosmonitoring_interfaces__rosidl_typesupport_introspection_c-b123cccd84f853cbf87f.json",
+					"name" : "rosmonitoring_interfaces__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosmonitoring_interfaces__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosmonitoring_interfaces__rosidl_typesupport_introspection_cpp-f77e72f70b4a45409311.json",
+					"name" : "rosmonitoring_interfaces__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosmonitoring_interfaces_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosmonitoring_interfaces_s__rosidl_typesupport_c-cee118cdb8debd3b2cf4.json",
+					"name" : "rosmonitoring_interfaces_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosmonitoring_interfaces_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosmonitoring_interfaces_s__rosidl_typesupport_fastrtps_c-fc3639111ae0106489be.json",
+					"name" : "rosmonitoring_interfaces_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosmonitoring_interfaces_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosmonitoring_interfaces_s__rosidl_typesupport_introspection_c-f5f22ca6dd6476fba879.json",
+					"name" : "rosmonitoring_interfaces_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rosmonitoring_interfaces_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rosmonitoring_interfaces_uninstall-f43c41e53a83756eb84b.json",
+					"name" : "rosmonitoring_interfaces_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-29158a1920803796eb36.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/david/husky_ws/build/rosmonitoring_interfaces",
+		"source" : "/home/david/husky_ws/src/rosmonitoring_interfaces"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

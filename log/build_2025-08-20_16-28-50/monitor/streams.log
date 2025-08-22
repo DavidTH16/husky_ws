@@ -1,0 +1,22 @@
+[12.482s] Invoking command in '/home/david/husky_ws/src/monitor': AMENT_PREFIX_PATH=/home/david/husky_ws/install/rosmonitoring_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/david/husky_ws/install/rosmonitoring_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/david/husky_ws/install/rosmonitoring_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/david/husky_ws/build/monitor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/david/husky_ws/install/monitor/lib/python3.12/site-packages:/home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/monitor build --build-base /home/david/husky_ws/build/monitor/build install --record /home/david/husky_ws/build/monitor/install.log --single-version-externally-managed install_data
+[12.882s] running egg_info
+[12.926s] writing ../../build/monitor/monitor.egg-info/PKG-INFO
+[12.926s] writing dependency_links to ../../build/monitor/monitor.egg-info/dependency_links.txt
+[12.926s] writing entry points to ../../build/monitor/monitor.egg-info/entry_points.txt
+[12.927s] writing requirements to ../../build/monitor/monitor.egg-info/requires.txt
+[12.927s] writing top-level names to ../../build/monitor/monitor.egg-info/top_level.txt
+[13.012s] reading manifest file '../../build/monitor/monitor.egg-info/SOURCES.txt'
+[13.016s] writing manifest file '../../build/monitor/monitor.egg-info/SOURCES.txt'
+[13.016s] running build
+[13.016s] running build_py
+[13.017s] running install
+[13.026s] running install_lib
+[13.072s] running install_data
+[13.072s] running install_egg_info
+[13.112s] removing '/home/david/husky_ws/install/monitor/lib/python3.12/site-packages/monitor-0.0.0-py3.12.egg-info' (and everything under it)
+[13.113s] Copying ../../build/monitor/monitor.egg-info to /home/david/husky_ws/install/monitor/lib/python3.12/site-packages/monitor-0.0.0-py3.12.egg-info
+[13.137s] running install_scripts
+[13.357s] Installing imu_husky_monitor script to /home/david/husky_ws/install/monitor/lib/monitor
+[13.358s] Installing lidar_husky_monitor script to /home/david/husky_ws/install/monitor/lib/monitor
+[13.358s] writing list of installed files to '/home/david/husky_ws/build/monitor/install.log'
+[13.409s] Invoked command in '/home/david/husky_ws/src/monitor' returned '0': AMENT_PREFIX_PATH=/home/david/husky_ws/install/rosmonitoring_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/david/husky_ws/install/rosmonitoring_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/david/husky_ws/install/rosmonitoring_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/david/husky_ws/build/monitor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/david/husky_ws/install/monitor/lib/python3.12/site-packages:/home/david/husky_ws/install/rosmonitoring_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/monitor build --build-base /home/david/husky_ws/build/monitor/build install --record /home/david/husky_ws/build/monitor/install.log --single-version-externally-managed install_data

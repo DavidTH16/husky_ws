@@ -1,0 +1,16 @@
+/home/david/husky_ws/install/launch_husky/share/launch_husky/launch/monitor.husky.py
+/home/david/husky_ws/install/launch_husky/share/ament_index/resource_index/package_run_dependencies/launch_husky
+/home/david/husky_ws/install/launch_husky/share/ament_index/resource_index/parent_prefix_path/launch_husky
+/home/david/husky_ws/install/launch_husky/share/launch_husky/environment/ament_prefix_path.sh
+/home/david/husky_ws/install/launch_husky/share/launch_husky/environment/ament_prefix_path.dsv
+/home/david/husky_ws/install/launch_husky/share/launch_husky/environment/path.sh
+/home/david/husky_ws/install/launch_husky/share/launch_husky/environment/path.dsv
+/home/david/husky_ws/install/launch_husky/share/launch_husky/local_setup.bash
+/home/david/husky_ws/install/launch_husky/share/launch_husky/local_setup.sh
+/home/david/husky_ws/install/launch_husky/share/launch_husky/local_setup.zsh
+/home/david/husky_ws/install/launch_husky/share/launch_husky/local_setup.dsv
+/home/david/husky_ws/install/launch_husky/share/launch_husky/package.dsv
+/home/david/husky_ws/install/launch_husky/share/ament_index/resource_index/packages/launch_husky
+/home/david/husky_ws/install/launch_husky/share/launch_husky/cmake/launch_huskyConfig.cmake
+/home/david/husky_ws/install/launch_husky/share/launch_husky/cmake/launch_huskyConfig-version.cmake
+/home/david/husky_ws/install/launch_husky/share/launch_husky/package.xml

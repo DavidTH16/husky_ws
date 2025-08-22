@@ -1,0 +1,1 @@
+<launch><node pkg="monitor" exec="lidar_husky_monitor" name="lidar_husky_monitor" output="screen" /><node pkg="monitor" exec="imu_husky_monitor" name="imu_husky_monitor" output="screen" /></launch>

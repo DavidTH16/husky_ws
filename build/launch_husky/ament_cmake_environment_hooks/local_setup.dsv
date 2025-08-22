@@ -1,0 +1,2 @@
+source;share/launch_husky/environment/ament_prefix_path.sh
+source;share/launch_husky/environment/path.sh

@@ -1,0 +1,3 @@
+[console_scripts]
+imu_husky_monitor = monitor.imu_husky_monitor:main
+lidar_husky_monitor = monitor.lidar_husky_monitor:main

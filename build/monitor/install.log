@@ -1,0 +1,17 @@
+/home/david/husky_ws/install/monitor/lib/python3.12/site-packages/monitor/__init__.py
+/home/david/husky_ws/install/monitor/lib/python3.12/site-packages/monitor/lidar_husky_monitor.py
+/home/david/husky_ws/install/monitor/lib/python3.12/site-packages/monitor/imu_husky_monitor.py
+/home/david/husky_ws/install/monitor/lib/python3.12/site-packages/monitor/__pycache__/__init__.cpython-312.pyc
+/home/david/husky_ws/install/monitor/lib/python3.12/site-packages/monitor/__pycache__/lidar_husky_monitor.cpython-312.pyc
+/home/david/husky_ws/install/monitor/lib/python3.12/site-packages/monitor/__pycache__/imu_husky_monitor.cpython-312.pyc
+/home/david/husky_ws/install/monitor/share/ament_index/resource_index/packages/monitor
+/home/david/husky_ws/install/monitor/share/monitor/package.xml
+/home/david/husky_ws/install/monitor/lib/python3.12/site-packages/monitor-0.0.0-py3.12.egg-info/requires.txt
+/home/david/husky_ws/install/monitor/lib/python3.12/site-packages/monitor-0.0.0-py3.12.egg-info/PKG-INFO
+/home/david/husky_ws/install/monitor/lib/python3.12/site-packages/monitor-0.0.0-py3.12.egg-info/SOURCES.txt
+/home/david/husky_ws/install/monitor/lib/python3.12/site-packages/monitor-0.0.0-py3.12.egg-info/top_level.txt
+/home/david/husky_ws/install/monitor/lib/python3.12/site-packages/monitor-0.0.0-py3.12.egg-info/dependency_links.txt
+/home/david/husky_ws/install/monitor/lib/python3.12/site-packages/monitor-0.0.0-py3.12.egg-info/zip-safe
+/home/david/husky_ws/install/monitor/lib/python3.12/site-packages/monitor-0.0.0-py3.12.egg-info/entry_points.txt
+/home/david/husky_ws/install/monitor/lib/monitor/imu_husky_monitor
+/home/david/husky_ws/install/monitor/lib/monitor/lidar_husky_monitor

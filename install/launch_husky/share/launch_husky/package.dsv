@@ -1,0 +1,11 @@
+source;share/launch_husky/hook/cmake_prefix_path.ps1
+source;share/launch_husky/hook/cmake_prefix_path.dsv
+source;share/launch_husky/hook/cmake_prefix_path.sh
+source;share/launch_husky/hook/pythonpath.ps1
+source;share/launch_husky/hook/pythonpath.dsv
+source;share/launch_husky/hook/pythonpath.sh
+source;share/launch_husky/local_setup.bash
+source;share/launch_husky/local_setup.dsv
+source;share/launch_husky/local_setup.ps1
+source;share/launch_husky/local_setup.sh
+source;share/launch_husky/local_setup.zsh
